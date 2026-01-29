@@ -1,8 +1,8 @@
 
 import { useParams } from "react-router-dom"
 import { useEffect, useState } from "react";
-import ProductDetailCard from "../components/ProductDetailCard/ProductDetailCard";
-import ReviewList from "../components/ReviewList";
+import ProductDetailCard from "../../components/ProductDetailCard/ProductDetailCard"
+import ReviewList from "../../components/ReviewList/ReviewList";
 import "./ProductDetail.css";
 
 const ProductDetail = ({favorites, toggleFavorite}) => {

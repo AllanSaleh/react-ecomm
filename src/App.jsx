@@ -1,13 +1,13 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom"
 import Home from "./pages/Home"
-import ProductSearch from "./pages/ProductSearch"
-import ProductDetail from "./pages/ProductDetail"
+import ProductDetail from "./pages/ProductDetail/ProductDetail"
 import Cart from "./pages/Cart/Cart"
-import Favorites from "./pages/Favorites"
-import Checkout from "./pages/Checkout"
+import Favorites from "./pages/Favorites/Favorites"
+import Checkout from "./pages/Checkout/Checkout"
 import Navbar from "./components/Navbar/Navbar"
 import { ToastContainer } from 'react-toastify';
 import { useState } from "react"
+import ProductSearch from "./pages/ProductSearch/ProductSearch"
 
 function App() {
 
